@@ -6,7 +6,7 @@ import { PromptHeader } from './components/PromptHeader';
 import { PromptForm } from './components/PromptForm';
 import { PromptOutput } from './components/PromptOutput';
 import { AudioWaveform } from './components/AudioWaveform';
-import { Music, Radio, Sparkles } from 'lucide-react';
+import { Music, Radio, Sparkles, MessageCircle } from 'lucide-react';
 
 const INITIAL_STATE: LyriaFormData = {
   proposito: 'Obra artística',
@@ -125,8 +125,19 @@ export default function App() {
 
       {/* Footer */}
       <footer className="border-t border-[#1F1F24] bg-[#0F0F12] py-5 text-center text-xs text-[#52525B]">
-        <p>
-          Generador de Prompts Lyria — Optimizado para arquitectura musical de Google Lyria, MusicFX y SynthID
+        <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+          <span>Generador de Prompts Lyria — Optimizado para arquitectura musical de Google Lyria, MusicFX y SynthID</span>
+          <span className="text-[#3F3F46]">•</span>
+          <a
+            href="https://wa.me/573125936836?text=Hola%20@dougnerio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-[#F9F5EF] underline decoration-[#FFC033] decoration-2 underline-offset-[6px] hover:text-[#FFC033] transition-colors inline-flex items-center gap-1.5"
+            title="Contactar a @dougnerio en WhatsApp (+57 312 593 6836)"
+          >
+            <MessageCircle className="w-3.5 h-3.5 text-[#FFC033]" strokeWidth={1.75} />
+            <span>desarrollado por @dougnerio</span>
+          </a>
         </p>
       </footer>
     </div>
