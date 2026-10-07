@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Prompts Lyria",
+  "description": "Herramienta especializada para crear y estructurar prompts musicales profesionales optimizados para Google Lyria AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
